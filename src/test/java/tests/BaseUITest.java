@@ -19,7 +19,6 @@ public class BaseUITest {
         driver.get("https://qa-scooter.praktikum-services.ru/");
         mainPage = new MainPage(driver);
         orderPage = new OrderPage(driver);
-        //ожидание загрузки старницы
     }
 
     @After
